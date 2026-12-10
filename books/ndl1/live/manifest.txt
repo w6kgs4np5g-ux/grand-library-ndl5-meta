@@ -1,0 +1,9 @@
+version=1
+updated=2026-12-10 12:17:24
+add5_books=54000
+start_bundle=4600
+bundles=5400
+repos=18
+title_tiles=2
+tiers=6,7
+bays=123
